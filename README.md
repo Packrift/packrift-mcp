@@ -1,5 +1,7 @@
 # Packrift MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-packrift-packrift-mcp-4382cd15/badge.svg)](https://www.tensorblock.co/mcp/servers/github-packrift-packrift-mcp-4382cd15)
+
 Packaging supplies for AI assistants. Packrift MCP lets Claude, ChatGPT, Cursor and any MCP client find, size, price and order packaging from Packrift's in-stock catalog of 20,000+ shipping boxes, mailers, poly bags, labels, packing tape, stretch film and void fill.
 
 - **Endpoint:** `https://mcp.packrift.com/mcp` (Streamable HTTP, no authentication)
